@@ -1,0 +1,7 @@
+# Cyclone Store .gitignore
+
+temp/
+database/connection.php
+*.log
+.DS_Store
+Thumbs.db
