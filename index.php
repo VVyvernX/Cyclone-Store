@@ -24,6 +24,8 @@ if (session_status() === PHP_SESSION_NONE) {
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/utility.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
@@ -53,6 +55,7 @@ if (session_status() === PHP_SESSION_NONE) {
     
     <!-- Custom JavaScript -->
     <script src="assets/js/validation.js" defer></script>
+    <script src="assets/js/enhancements.js" defer></script>
     <script src="assets/js/app.js" defer></script>
     
     <!-- Initialize App -->

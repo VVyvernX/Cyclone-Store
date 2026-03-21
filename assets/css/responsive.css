@@ -1,0 +1,553 @@
+/* Cyclone Store - Responsive Design & Mobile Optimizations */
+
+/* Extra Small Devices (phones, 575px and down) */
+@media (max-width: 575.98px) {
+    /* Typography */
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.25rem; }
+    h4 { font-size: 1.1rem; }
+    h5 { font-size: 1rem; }
+    
+    /* Spacing */
+    .section { padding: 2rem 0; }
+    .section-sm { padding: 1.5rem 0; }
+    .section-lg { padding: 2.5rem 0; }
+    
+    /* Navbar */
+    .navbar {
+        padding: 0.5rem 0;
+    }
+    
+    .navbar-brand {
+        font-size: 1.25rem;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .navbar-nav .nav-link {
+        margin: 0.25rem 0;
+        padding: 0.75rem 1rem;
+    }
+    
+    /* Search Bar */
+    #searchForm {
+        margin: 1rem 0;
+    }
+    
+    #searchInput {
+        font-size: 0.9rem;
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: 2rem 0;
+        text-align: center;
+    }
+    
+    .hero h1 {
+        font-size: 1.75rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    /* Category Cards */
+    .category-card {
+        padding: 1.5rem 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .category-card i {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    /* Product Cards */
+    .product-card {
+        margin-bottom: 1rem;
+    }
+    
+    .product-card .card-img-top {
+        height: 200px;
+    }
+    
+    .product-card .badge-sale,
+    .product-card .badge-new {
+        font-size: 0.65rem;
+        padding: 0.2rem 0.5rem;
+    }
+    
+    /* Filter Panel */
+    .filter-panel {
+        position: static;
+        margin-bottom: 2rem;
+        padding: 1rem;
+    }
+    
+    .filter-panel h5 {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    /* Product Listing */
+    .products-container .col-md-4 {
+        margin-bottom: 1rem;
+    }
+    
+    /* Product Detail */
+    .product-gallery {
+        margin-bottom: 2rem;
+    }
+    
+    .product-gallery .main-image img {
+        max-height: 300px;
+    }
+    
+    .thumbnail-images img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .product-info h1 {
+        font-size: 1.5rem;
+    }
+    
+    .price {
+        font-size: 1.5rem;
+    }
+    
+    /* Shopping Cart */
+    .cart-item {
+        padding: 1rem 0;
+    }
+    
+    .cart-item img {
+        max-width: 60px;
+        height: 60px;
+    }
+    
+    .cart-item .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    
+    /* Checkout */
+    .checkout-form .row > div {
+        margin-bottom: 1rem;
+    }
+    
+    .payment-details {
+        margin-top: 1rem;
+    }
+    
+    /* Auth Forms */
+    .auth-tabs .nav-tabs {
+        flex-direction: column;
+    }
+    
+    .auth-tabs .nav-tabs .nav-link {
+        border-bottom: 1px solid #dee2e6;
+        border-radius: 0;
+    }
+    
+    /* Footer */
+    footer {
+        text-align: center;
+    }
+    
+    footer .row > div {
+        margin-bottom: 2rem;
+    }
+    
+    footer .d-flex {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    /* Buttons */
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    /* Forms */
+    .form-control {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+    
+    .form-select {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Tables */
+    .table {
+        font-size: 0.85rem;
+    }
+    
+    .table th,
+    .table td {
+        padding: 0.5rem;
+        vertical-align: middle;
+    }
+    
+    /* Modals */
+    .modal-dialog {
+        margin: 1rem;
+    }
+    
+    .modal-body {
+        padding: 1rem;
+    }
+    
+    /* Toasts */
+    .toast-container {
+        top: 1rem;
+        right: 1rem;
+        left: 1rem;
+    }
+    
+    .toast {
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Small Devices (landscape phones, 576px to 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    /* Hero Section */
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    /* Product Cards */
+    .product-card .card-img-top {
+        height: 220px;
+    }
+    
+    /* Category Cards */
+    .category-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    /* Filter Panel */
+    .filter-panel {
+        position: sticky;
+        top: 80px;
+    }
+}
+
+/* Medium Devices (tablets, 768px to 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    /* Navbar */
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+    
+    /* Hero Section */
+    .hero h1 {
+        font-size: 2.25rem;
+    }
+    
+    /* Product Cards */
+    .product-card .card-img-top {
+        height: 240px;
+    }
+    
+    /* Category Cards */
+    .category-card {
+        padding: 2rem;
+    }
+    
+    /* Filter Panel */
+    .filter-panel {
+        position: sticky;
+        top: 80px;
+    }
+    
+    /* Product Detail */
+    .product-gallery .main-image img {
+        max-height: 350px;
+    }
+    
+    /* Shopping Cart */
+    .cart-item img {
+        max-width: 80px;
+        height: 80px;
+    }
+}
+
+/* Large Devices (desktops, 992px to 1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    /* Hero Section */
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    /* Product Cards */
+    .product-card .card-img-top {
+        height: 260px;
+    }
+    
+    /* Filter Panel */
+    .filter-panel {
+        position: sticky;
+        top: 100px;
+    }
+}
+
+/* Extra Large Devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    /* Hero Section */
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    /* Product Cards */
+    .product-card .card-img-top {
+        height: 280px;
+    }
+    
+    /* Filter Panel */
+    .filter-panel {
+        position: sticky;
+        top: 100px;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Remove hover effects on touch devices */
+    .product-card:hover {
+        transform: none;
+    }
+    
+    .hover-lift:hover {
+        transform: none;
+    }
+    
+    .hover-scale:hover {
+        transform: none;
+    }
+    
+    /* Increase tap targets */
+    .btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    .nav-link {
+        padding: 0.75rem 1rem;
+    }
+    
+    .form-control,
+    .form-select {
+        min-height: 44px;
+    }
+    
+    /* Adjust spacing for touch */
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .product-card {
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Improve image quality on retina displays */
+    .card-img-top {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Dark mode support (future enhancement) */
+@media (prefers-color-scheme: dark) {
+    /* This can be expanded for full dark mode support */
+    .skeleton {
+        background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    /* Disable animations for users who prefer reduced motion */
+    .animate-fade-in,
+    .animate-slide-in-left,
+    .animate-slide-in-right,
+    .animate-slide-in-up,
+    .animate-slide-in-down,
+    .animate-scale-in,
+    .animate-bounce,
+    .animate-pulse,
+    .animate-shake,
+    .animate-spin {
+        animation: none;
+    }
+    
+    .product-card,
+    .btn,
+    .form-control,
+    .hover-lift,
+    .hover-scale {
+        transition: none;
+    }
+}
+
+/* Print styles */
+@media print {
+    /* Hide unnecessary elements */
+    .navbar,
+    .footer,
+    .btn,
+    .toast-container,
+    .back-to-top,
+    .filter-panel,
+    .pagination {
+        display: none !important;
+    }
+    
+    /* Ensure content fits on page */
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    /* Product cards for print */
+    .product-card {
+        break-inside: avoid;
+        border: 1px solid #000;
+        margin-bottom: 1rem;
+    }
+    
+    /* Ensure text is readable */
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: #000;
+        background: #fff;
+    }
+    
+    /* Links */
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+    
+    /* Tables */
+    .table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+    
+    .table th,
+    .table td {
+        border: 1px solid #000;
+        padding: 8px;
+    }
+}
+
+/* Landscape orientation optimizations */
+@media (orientation: landscape) and (max-height: 500px) {
+    /* Reduce vertical spacing on small landscape screens */
+    .hero {
+        padding: 1rem 0;
+    }
+    
+    .section {
+        padding: 1.5rem 0;
+    }
+    
+    .navbar {
+        padding: 0.25rem 0;
+    }
+    
+    /* Compact modals for landscape */
+    .modal-dialog {
+        margin: 0.5rem;
+        max-height: 90vh;
+    }
+    
+    .modal-body {
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+}
+
+/* Specific device adjustments */
+/* iPhone SE and similar small phones */
+@media (max-width: 375px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    
+    .product-card .card-body {
+        padding: 1rem;
+    }
+    
+    .btn {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+/* iPad and similar tablets */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+    .filter-panel {
+        position: static;
+        margin-bottom: 2rem;
+    }
+    
+    .products-container .col-md-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Ultra-wide screens */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .product-card .card-img-top {
+        height: 320px;
+    }
+}
+
+/* Accessibility improvements */
+@media (prefers-contrast: high) {
+    .btn {
+        border-width: 2px;
+    }
+    
+    .form-control,
+    .form-select {
+        border-width: 2px;
+    }
+    
+    .card {
+        border-width: 2px;
+    }
+}
